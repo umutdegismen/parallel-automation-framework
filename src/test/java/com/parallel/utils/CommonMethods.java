@@ -30,6 +30,7 @@ public class CommonMethods extends ExcelUtils {
 	 * @param text
 	 */
 	public static void sendText(WebElement element, String text) {
+		element.clear();
 		element.sendKeys(text);
 	}
 
