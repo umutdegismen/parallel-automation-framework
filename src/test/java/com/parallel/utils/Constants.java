@@ -21,8 +21,12 @@ public class Constants {
 	   OR - change the parallelThreadCount through maven command
 	   -> mvn clean test -Denv=api -Ddataproviderthreadcount=3
 	 */
-	public static final String CONFIGURATION_FILEPATH = System.getProperty("user.dir") + "/src/test/resources/configs/env/"
-			+ System.getProperty("env", "qa") + "/configuration.properties";
+	public static final String CONFIGURATION_FILEPATH = 
+			System.getProperty("user.dir") 
+					+ "/src/test/resources/configs/env/" 
+					+ System.getProperty("env", "qa") 
+					+ "/configuration.properties";
+	
 
 	public static final String SCREENSHOT_FILEPATH = System.getProperty("user.dir") + "/screenshots/";
 
